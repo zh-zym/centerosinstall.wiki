@@ -1,1 +1,1 @@
-###center os安装数据库的坑
+###  center os安装数据库的坑

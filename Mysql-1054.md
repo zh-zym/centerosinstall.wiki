@@ -1,0 +1,6 @@
+体现为  group by order by 不在同一列上
+配置文件增加
+```[mysqld]
+```sql_mode='STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION'
+然后重启
+
